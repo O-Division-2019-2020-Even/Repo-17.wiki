@@ -1,0 +1,74 @@
+  ## 1.1 QUESTIONS AND ANSWERS :-
+
+##|Sl no|Questions|Answers|Objective/Constraint/Function|
+
+|1|What must be the size of robot?|(15*10*15) Cubic cmS|Constraints|
+|2|What must be the maximum weight of robot?|Not exceeding 300 gms|Constraints|
+|3|Should the robot be movable or not?|No|	|
+|4|How might the robot start?|By any means|Function|
+
+|5|Should the robot be user friendly?|Yes|Objective|
+|6|How much robot can cost?|5K|Constraints|
+
+|7|Should there be any music played while writing?|No|	|
+|8|What other features are expected in robot?|Compact/ Light weighted/ Durable|Objective|
+|9|Should the robot write/draw continuously or until user says stop?|Until user says stop|Objective|
+|10|Of what material the robot must be made of?|Either of them|Objective|
+|11|Should the robot be semiautomatic/ manual?|Semiautomatic|Objective|
+|12|Should the robot sense the paper?|Yes|Function|
+|13|Should the robot arm must contain pen/pencil holder?|Yes|Function|
+|14|Should the robot display stop notification?|Yes|Function| 
+
+
+
+
+ ** 1.2 Basic survey and requirements
+
+|Sl nO|observation from surveys|Requirements|
+|1|Weight of robot|It should be easy to carry and transportable|
+|2|No of operations|The robot should work fine for at least 8 to 10 attempts|
+|3|cost|Robot should be built with minimum budget|
+|4|How long can it run|The Robot should run 1 hrs  continuously|
+|5|Materials to be used|Durable|
+
+
+
+ ** 1.3 Identifying Client's Objectives
+
+|sl no|Objectives|
+|1|Robot should be semi-automatic|
+|2|Robot should be portable|
+|3|Robot should be user friendly|
+
+
+
+
+** 1.4 Identifying constraints
+
+|sl no|Constraints|
+|1|Robot should be less weighted|
+|2|Dimensions (15*10*15) cubic cms|
+|3|Robot should work 1hr continuously|
+|4|It should be durable for 4 to 5 uses|
+|5|Cost of the robot should be within 5k|
+
+
+
+
+** 1.5 Establish Functions
+
+|sl no|Functions|
+|1|Indicate that process that has been completed to the user|
+|2|Detect the pen/pencil|
+|3|Grip the pen/pencil|
+|4|Sense the paper|
+|5|Write or draw something|
+|6|It must contain two bots one trained and the other copying it|
+|7|It must display stop notification|
+
+
+
+** 1.6 Problem definition
+
+Design a semi-automatic mini robot which can be trained to draw or write something on paper. It should be user-friendly robot and should not exceed weight of 300gms and dimensions of 15cms*10cms*15cms of length, breadth and height respectively. The machine should sense the paper before writing or drawing.It must contain two bots one trained and the other copying it. It must display stop notification. The budget to build a mini robot should not exceed Rs.5000 and should work continuously for 1 hour Machine should be compact, light weighted, durable and must write or draw something until user says stop.
+

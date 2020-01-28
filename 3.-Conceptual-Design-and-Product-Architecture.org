@@ -1,0 +1,3 @@
+*** Establishing Means- Morphological Chart
+|Sl. No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]

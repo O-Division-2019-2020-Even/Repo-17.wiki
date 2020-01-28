@@ -5,7 +5,7 @@
 |1|What must be the size of robot?|(15*10*15) Cubic cmS|Constraints|
 |2|What must be the maximum weight of robot?|Not exceeding 300 gms|Constraints|
 |3|Should the robot be movable or not?|No|	|
-|4|How might the robot start?|By any means|Function|
+|4|How might the robot start?|ON/OFF|Function|
 
 |5|Should the robot be user friendly?|Yes|Objective|
 |6|How much robot can cost?|5K|Constraints|
@@ -13,11 +13,10 @@
 |7|Should there be any music played while writing?|No|	|
 |8|What other features are expected in robot?|Compact/ Light weighted/ Durable|Objective|
 |9|Should the robot write/draw continuously or until user says stop?|Until user says stop|Objective|
-|10|Of what material the robot must be made of?|Either of them|Objective|
-|11|Should the robot be semiautomatic/ manual?|Semiautomatic|Objective|
-|12|Should the robot sense the paper?|Yes|Function|
-|13|Should the robot arm must contain pen/pencil holder?|Yes|Function|
-|14|Should the robot display stop notification?|Yes|Function| 
+|10|Should the robot be semiautomatic/ manual?|Semiautomatic|Objective|
+|11|Should the robot sense the paper?|Yes|Function|
+|12|Should the robot arm must contain pen/pencil holder?|Yes|Function|
+|13|Should the robot display stop notification?|Yes|Function| 
 
 
 
@@ -58,13 +57,15 @@
 ** 1.5 Establish Functions
 
 |sl no|Functions|
-|1|Indicate that process that has been completed to the user|
-|2|Detect the pen/pencil|
-|3|Grip the pen/pencil|
-|4|Sense the paper|
-|5|Write or draw something|
-|6|It must contain two bots one trained and the other copying it|
-|7|It must display stop notification|
+|1|It must contain two bots one trained and the other copying it|
+|2|Robot to be trained|
+|3|Indicate that process that has been completed to the user|
+|4|Hold the pencil|
+|5|Hold the Paper|
+|6|Grip the pen/pencil|
+|7|Sense the paper|
+|8|Write or draw something|
+|9|It must display process complete notification|
 
 
 

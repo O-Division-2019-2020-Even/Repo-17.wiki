@@ -1,3 +1,9 @@
 *** Establishing Means- Morphological Chart
 |Sl. No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]
+|1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]|[[https://cdn.thingiverse.com/renders/c5/29/60/d4/e9/8a84afac83970c3e05c0541da4e561bd_preview_featured.JPG]]|
+
+|2|Holding pen/pencil|[[https://image.shutterstock.com/image-illustration/illustration-robot-holding-pen-600w-79270183.jpg]]|[[https://i.pinimg.com/originals/05/fd/bb/05fdbb047ec591188ed2f9d5a3dc33d4.jpg]]|[[https://hackaday.com/wp-content/uploads/2018/10/3d2d_detail.jpg]]|[[https://cdn.evilmadscientist.com/sites/axidraw/sea3_1920c.jpg]]|
+
+|3|Grip the pencil|[[https://asset.conrad.com/media10/isa/160267/c1/-/en/1891658_BB_00_FB/image.jpg]]|[[https://goimprints.s3.amazonaws.com/images/products/4859423/robot-series-r-acrobat-pen-4.jpg]]|[[https://cdn.mos.cms.futurecdn.net/3kv5ETicuCdUSQZzeCNXui-1200-80.jpg]]|[[https://www.anythinglefthanded.co.uk/acatalog/227F_z.jpg]]|
+
+|4|Robotic clamp|[[https://i.ytimg.com/vi/qKZLx1wtFCk/maxresdefault.jpg]]|[[https://hackster.imgix.net/uploads/attachments/472830/gripper2_rom695FjAJ.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg]]|[[http://qqtrading.com.my/image/cache/catalog/Products/Robotic/Gripper/Robot-Claw-Clamp-Holder-Gripper-Aluminum-Alloy-Arm-for-Arduino-DIY-Assembled-1-700x700-product_popup.jpg]]|[[https://i.pinimg.com/236x/97/b9/6c/97b96c1644febc92832a3923d4d16f18--robot-gripper-corum.jpg]]|

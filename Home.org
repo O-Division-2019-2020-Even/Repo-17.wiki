@@ -1,0 +1,9 @@
+Welcome to team 17!
+
+We are working on *Lead through programming*
+
+|Roll No.|Name|USN|
+|1505|Bodhi Satwa Mishra|01FE19BCS222|
+|1530|Raj Verma|01FE19BCS248|
+|1546|Sanjana Hulakund||
+|1569|Shreya C Diggai||

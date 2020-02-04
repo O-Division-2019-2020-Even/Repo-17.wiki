@@ -7,3 +7,5 @@
 |3|Grip the pencil|[[https://asset.conrad.com/media10/isa/160267/c1/-/en/1891658_BB_00_FB/image.jpg]]|[[https://goimprints.s3.amazonaws.com/images/products/4859423/robot-series-r-acrobat-pen-4.jpg]]|[[https://cdn.mos.cms.futurecdn.net/3kv5ETicuCdUSQZzeCNXui-1200-80.jpg]]|[[https://www.anythinglefthanded.co.uk/acatalog/227F_z.jpg]]|
 
 |4|Writing|[[https://www.robotshop.com/media/files/images2/axidraw-v3-personal-writing-drawing-robot-desc1.jpg]]|[[https://assets.newatlas.com/dims4/default/502d82c/2147483647/strip/true/crop/852x467+0+0/resize/852x467!/quality/90/?url=https%3A%2F%2Fassets.newatlas.com%2Farchive%2Fbond-1.jpg]]|[[https://i.pinimg.com/originals/92/13/76/9213764cc103c51301044156ee232926.jpg]]|
+
+|5|Sense the paper|IR [[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/ir.jpg?raw=true]]|[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/PIR.jpg?raw=true]]|https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/ultrasonic.jpeg?raw=true||

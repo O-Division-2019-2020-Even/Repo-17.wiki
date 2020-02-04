@@ -1,6 +1,6 @@
 *** Establishing Means- Morphological Chart
 |Sl. No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]|[[https://cdn.thingiverse.com/renders/c5/29/60/d4/e9/8a84afac83970c3e05c0541da4e561bd_preview_featured.JPG]]|
+|1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]|Display  [[https://cdn.thingiverse.com/renders/c5/29/60/d4/e9/8a84afac83970c3e05c0541da4e561bd_preview_featured.JPG]]|
 
 |2|Holding pen/pencil|[[https://image.shutterstock.com/image-illustration/illustration-robot-holding-pen-600w-79270183.jpg]]|[[https://i.pinimg.com/originals/05/fd/bb/05fdbb047ec591188ed2f9d5a3dc33d4.jpg]]|[[https://hackaday.com/wp-content/uploads/2018/10/3d2d_detail.jpg]]|[[https://cdn.evilmadscientist.com/sites/axidraw/sea3_1920c.jpg]]|
 
@@ -8,4 +8,4 @@
 
 |4|Writing|[[https://www.robotshop.com/media/files/images2/axidraw-v3-personal-writing-drawing-robot-desc1.jpg]]|[[https://assets.newatlas.com/dims4/default/502d82c/2147483647/strip/true/crop/852x467+0+0/resize/852x467!/quality/90/?url=https%3A%2F%2Fassets.newatlas.com%2Farchive%2Fbond-1.jpg]]|[[https://i.pinimg.com/originals/92/13/76/9213764cc103c51301044156ee232926.jpg]]|
 
-|5|Sense the paper|IR [[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/ir.jpg?raw=true]]|[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/PIR.jpg?raw=true]]|https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/ultrasonic.jpeg?raw=true||
+|5|Sense the paper|IR [[https://projectiot123.com/wp-content/uploads/2019/03/Proximity-Sensor.jpg]]|PIR [[https://www.sparkpcb.com/images/watermarked/1/detailed/2/HC-SR501_Pyroelectric_Infrared_PIR_Motion_Sensor_Module.jpg]]|Ultrasonic [[https://robohaat.com/wp-content/uploads/2017/08/232-thickbox_default-ultrasonic-sensor.jpg]]||

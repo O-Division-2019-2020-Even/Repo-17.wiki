@@ -7,6 +7,8 @@ A robot manufacturing industry is interested in showcasing their new robot which
 
 Robot software is the set of coded commands or instructions that tell a mechanical device and electronic system, known together as a robot, what tasks to perform. Robot software is used to perform autonomous tasks. Many software systems and frameworks have been proposed to make programming robots easier.
 
+The main objective of this project is to design a lead through method for point to point robot programming using incremental encoder feedback, which can record, save and playback the robot motion while considering the accuracy and precision of the robot. To validate the method, experiments were conducted in this project, where an operator manually moves a two DOF (degree of freedom) robotic arm on a white board while the encoder feedback was recorded and later played back by the robot. Then both recorded and playback trajectories were compared and analyzed. The result shows that the played back accuracy is 96.17% for motor 1 and 97.86% for motor 2.
+
 ###  1. What kind of information sources are to be searched?
 
 ![image](https://i.ytimg.com/vi/JDn4ABgbeGQ/maxresdefault.jpg)

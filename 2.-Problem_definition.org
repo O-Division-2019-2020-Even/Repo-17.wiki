@@ -1,7 +1,9 @@
-  ## 1.1 QUESTIONS AND ANSWERS :-
+* *PROBLEM DEFINITION*
+** NEED STATEMENT
+A robot manufacturing industry is interested in showcasing their new robot which has “Lead Through Programming” feature in it. The industry is interested in putting up a demo of a mini-robot which can be trained to draw , write, carve, engrave something on paper/wood.
 
-##|Sl no|Questions|Answers|Objective/Constraint/Function|
-
+*** 1.1 QUESTIONS AND ANSWERS 👎 
+|Sl no|Questions|Answers|Objective/Constraint/Function|
 |1|What must be the size of robot?|(15*10*15) Cubic cmS|Constraints|
 |2|What must be the maximum weight of robot?|Not exceeding 300 gms|Constraints|
 |3|Should the robot be movable or not?|No|	|
@@ -18,10 +20,7 @@
 |12|Should the robot arm must contain pen/pencil holder?|Yes|Function|
 |13|Should the robot display stop notification?|Yes|Function| 
 
-
-
-
- ** 1.2 Basic survey and requirements
+*** 1.2 Basic survey and requirements
 
 |Sl nO|observation from surveys|Requirements|
 |1|Weight of robot|It should be easy to carry and transportable|
@@ -32,13 +31,16 @@
 
 
 
- ** 1.3 Identifying Client's Objectives
+*** 1.3 Identifying Client's Objectives
 
 |sl no|Objectives|
 |1|Robot should be semi-automatic|
 |2|Robot should be portable|
 |3|Robot should be user friendly|
 
+*Problem Definition version 1.1*
+
+Design a robot which is semiautomatic and portable, which can write and draw simple shapes which is precise as expected by the user. The machine should be user friendly.
 
 
 
@@ -46,12 +48,13 @@
 
 |sl no|Constraints|
 |1|Robot should be less weighted|
-|2|Dimensions (15*10*15) cubic cms|
+|2|Dimensions (100*30*15) cubic cms|
 |3|Robot should work 1hr continuously|
 |4|It should be durable for 4 to 5 uses|
 |5|Cost of the robot should be within 5k|
+*Problem Definition version 1.2*
 
-
+Design a machine which is semiautomatic,portable and user friendly,which can trainable , should be able to draw simple and different types of shapes, should be free in movements and should also write with different orientations.The machine should be less than 1 kg and it should not exceed the dimensions 100 cm X 30 cm X 15 cm size and on the work piece on A4 size. The build cost should not exceed RS.5000.
 
 
 ** 1.5 Establish Functions
@@ -71,5 +74,5 @@
 
 ** 1.6 Problem definition
 
-Design a semi-automatic mini robot which can be trained to draw or write something on paper. It should be user-friendly robot and should not exceed weight of 300gms and dimensions of 15cms*10cms*15cms of length, breadth and height respectively. The machine should sense the paper before writing or drawing.It must contain two bots one trained and the other copying it. It must display stop notification. The budget to build a mini robot should not exceed Rs.5000 and should work continuously for 1 hour Machine should be compact, light weighted, durable and must write or draw something until user says stop.
+Design a semi-automatic mini robot which can be trained to draw or write something on paper. It should be user-friendly robot and should not exceed weight of 300gms and dimensions of 100cms*30cms*15cms of length, breadth and height respectively. The machine should sense the paper before writing or drawing.It must contain two bots one trained and the other copying it. It must display stop notification. The budget to build a mini robot should not exceed Rs.5000 and should work continuously for 1 hour Machine should be compact, light weighted, durable and must write or draw something until user says stop.
 

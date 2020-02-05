@@ -44,7 +44,7 @@ Design a robot which is semiautomatic and portable, which can write and draw sim
 
 
 
-** 1.4 Identifying constraints
+*** 1.4 Identifying constraints
 
 |sl no|Constraints|
 |1|Robot should be less weighted|
@@ -57,7 +57,7 @@ Design a robot which is semiautomatic and portable, which can write and draw sim
 Design a machine which is semiautomatic,portable and user friendly,which can trainable , should be able to draw simple and different types of shapes, should be free in movements and should also write with different orientations.The machine should be less than 1 kg and it should not exceed the dimensions 100 cm X 30 cm X 15 cm size and on the work piece on A4 size. The build cost should not exceed RS.5000.
 
 
-** 1.5 Establish Functions
+*** 1.5 Establish Functions
 
 |sl no|Functions|
 |1|It must contain two bots one trained and the other copying it|
@@ -72,7 +72,7 @@ Design a machine which is semiautomatic,portable and user friendly,which can tra
 
 
 
-** 1.6 Problem definition
+*** 1.6 Problem definition
 
 Design a semi-automatic mini robot which can be trained to draw or write something on paper. It should be user-friendly robot and should not exceed weight of 300gms and dimensions of 100cms*30cms*15cms of length, breadth and height respectively. The machine should sense the paper before writing or drawing.It must contain two bots one trained and the other copying it. It must display stop notification. The budget to build a mini robot should not exceed Rs.5000 and should work continuously for 1 hour Machine should be compact, light weighted, durable and must write or draw something until user says stop.
 

@@ -8,14 +8,14 @@
 
 * PUGH CHART
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
-|Semi automatic||
-|User friendly||
-|Cost||
-|Portable||
-|Continuity maintained in working||
-|+Score|
-|-Score|
-|Total|
+|Semi automatic||||||
+|User friendly||||||
+|Cost||||||
+|Portable||||||
+|Continuity maintained in working||||||
+|+Score||||||
+|-Score||||||
+|Total||||||
 
 The best concept selected is
 

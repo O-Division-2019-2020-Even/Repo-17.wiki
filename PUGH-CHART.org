@@ -20,4 +20,34 @@
 The best concept selected is
 
 ** Justifications
-
+  |Design 1|Objective|Score given|Justification|
+  ||Semi automatic||
+  ||User friendly||
+  ||Cost||
+  ||Portable||
+  ||Continuity maintained in working||
+  |Design 1|Objective|Score given|Justification|
+  ||Semi automatic||
+  ||User friendly||
+  ||Cost||
+  ||Portable||
+  ||Continuity maintained in working||
+  |Design 1|Objective|Score given|Justification|
+  ||Semi automatic||
+  ||User friendly||
+  ||Cost||
+  ||Portable||
+  ||Continuity maintained in working||
+  |Design 1|Objective|Score given|Justification|
+  ||Semi automatic||
+  ||User friendly||
+  ||Cost||
+  ||Portable||
+  ||Continuity maintained in working||
+  |Design 1|Objective|Score given|Justification|
+  ||Semi automatic||
+  ||User friendly||
+  ||Cost||
+  ||Portable||
+  ||Continuity maintained in working||
+ 

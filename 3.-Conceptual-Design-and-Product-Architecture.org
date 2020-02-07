@@ -1,3 +1,9 @@
+** Function Chart
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/function.jpg]]
+
+** Function Clusturing Chart
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/clustering.jpg]] 
+
 *** Establishing Means- Morphological Chart
 |Sl. No.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |1|Notifications|LED [[https://upload.wikimedia.org/wikipedia/commons/c/cb/RBG-LED.jpg]]|Buzzer [[https://www.pcboard.ca/image/cache/catalog/products/buzzers/piezo-buzzer/piezo-buzzer-01-800x800.jpg]]|Vibrator [[https://image.shutterstock.com/image-vector/mobile-phone-vibration-call-notification-600w-1483587977.jpg]]|Display  [[https://cdn.thingiverse.com/renders/c5/29/60/d4/e9/8a84afac83970c3e05c0541da4e561bd_preview_featured.JPG]]|
@@ -11,3 +17,24 @@
 |5|Sense the paper|IR [[https://projectiot123.com/wp-content/uploads/2019/03/Proximity-Sensor.jpg]]|PIR [[https://www.sparkpcb.com/images/watermarked/1/detailed/2/HC-SR501_Pyroelectric_Infrared_PIR_Motion_Sensor_Module.jpg]]|Ultrasonic [[https://robohaat.com/wp-content/uploads/2017/08/232-thickbox_default-ultrasonic-sensor.jpg]]|Colour_ sensor[[https://www.rhydolabz.com/bmz_cache/8/8fbea53853b44aa2b31da5d449ca4ba4.image.600x600.jpg]]|
 
 |6|Sensor for Training|Potentiometer [[https://upload.wikimedia.org/wikipedia/commons/0/0a/Electronic-Component-Potentiometer.jpg]]|Force Sensor[[https://media-cdn.seeedstudio.site/media/catalog/product/cache/9d0ce51a71ce6a79dfa2a98d65a0f0bd/h/t/httpsstatics3.seeedstudio.comseeedfile2018-08bazaar897316_2.jpg]]|CMOS sensor [[https://www.novuslight.com/uploads/n/Organic-CMOS-Image-Sensor.jpg]]|Flex Sensor [[https://cdn.sparkfun.com/assets/learn_tutorials/5/1/0/Flex_Force_Sensitive_SoftPot_Sensor_Clincher_Connector.jpg]]|
+
+** *Concept Design*
+
+*Design 1*
+
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/sh01.jpg]]
+
+*Design 2*
+
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/sj01.jpg]]
+
+*Design 3*
+
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/rj01.jpg]]
+
+*Design 4*
+
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/bs01.jpg]]
+
+[[https://github.com/O-Division-2019-2020-Even/Repo-17/blob/master/bs02.jpg]]
+

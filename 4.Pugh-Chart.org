@@ -23,9 +23,9 @@ The best concept selected is  DESIGN 2
   |Design 1|Objective|Score given|Justification|
   ||Semi automatic|+8|Compared to datum in this design input is taken manually stored and output is given through robot|
   ||User friendly|+9|The process of using this design machine and input given manually makes it easier.|
-  ||Cost||The standard parts used in this design would cost much than datum|
-  ||Portable|| Approximate weight of this design machine is more than compared to datum |
-  ||Continuity maintained in working||Usage of standard parts makes it better continous in work.|
+  ||Cost|-5|The standard parts used in this design would cost much than datum|
+  ||Portable|-7| Approximate weight of this design machine is more than compared to datum |
+  ||Continuity maintained in working|+6|Usage of standard parts makes it better continous in work.|
   |Design 2|Objective|Score given|Justification|
   ||Semi automatic|||
   ||User friendly|||

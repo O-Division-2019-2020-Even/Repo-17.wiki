@@ -1,31 +1,31 @@
 * CONCEPTUAL DESIGN
 |OBJECTIVES|WEIGHTAGE|
-|Semi automatic||
-|User friendly||
-|Cost||
-|Portable||
-|Continuity maintained in working||
+|Semi automatic|8|
+|User friendly|9|
+|Cost|5|
+|Portable|7|
+|Continuity maintained in working|6|
 
 * PUGH CHART
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
-|Semi automatic||||||
-|User friendly||||||
-|Cost||||||
-|Portable||||||
-|Continuity maintained in working||||||
-|+Score||||||
-|-Score||||||
-|Total||||||
+|Semi automatic|8|+|+|-|DATUM|
+|User friendly|9|+|++|+|DATUM|
+|Cost|5|--|++|+|DATUM|
+|Portable|7|--|+|--|DATUM|
+|Continuity maintained in working|6|+|+|--|DATUM|
+|+Score||23|49|14||
+|-Score||12|0|21||
+|Total|35|11|49|-7|0|
 
-The best concept selected is
+The best concept selected is  DESIGN 2
 
 ** Justifications
   |Design 1|Objective|Score given|Justification|
-  ||Semi automatic|||
-  ||User friendly|||
-  ||Cost|||
-  ||Portable|||
-  ||Continuity maintained in working|||
+  ||Semi automatic|+8|Compared to datum in this design input is taken manually stored and output is given through robot|
+  ||User friendly|+9|The process of using this design machine and input given manually makes it easier.|
+  ||Cost||The standard parts used in this design would cost much than datum|
+  ||Portable|| Approximate weight of this design machine is more than compared to datum |
+  ||Continuity maintained in working||Usage of standard parts makes it better continous in work.|
   |Design 2|Objective|Score given|Justification|
   ||Semi automatic|||
   ||User friendly|||

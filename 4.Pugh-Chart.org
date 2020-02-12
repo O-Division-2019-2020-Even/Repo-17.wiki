@@ -27,11 +27,11 @@ The best concept selected is  DESIGN 2
   ||Portable|-7| Approximate weight of this design machine is more than compared to datum |
   ||Continuity maintained in working|+6|Usage of standard parts makes it better continous in work.|
   |Design 2|Objective|Score given|Justification|
-  ||Semi automatic|||
-  ||User friendly|||
-  ||Cost|||
-  ||Portable|||
-  ||Continuity maintained in working|||
+  ||Semi automatic|+8|It can be semiautomatically operated by using Ben-box software(https://goo.gl/XJNEny)|
+  ||User friendly|+16|As compared to datum it is easy to use as well as easy to carry.|
+  ||Cost|+10|as compared  to datum this bot is cost effective.|
+  ||Portable|+7|It can easily carried from one place to other.|
+  ||Continuity maintained in working|+6|This bot works continously and efficiently as compared with datum.|
   |Design 3|Objective|Score given|Justification|
   ||Semi automatic|||
   ||User friendly|||

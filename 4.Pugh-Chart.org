@@ -33,11 +33,11 @@ The best concept selected is  DESIGN 2
   ||Portable|+7|It can easily carried from one place to other.|
   ||Continuity maintained in working|+6|This bot works continously and efficiently as compared with datum.|
   |Design 3|Objective|Score given|Justification|
-  ||Semi automatic|||
-  ||User friendly|||
-  ||Cost|||
-  ||Portable|||
-  ||Continuity maintained in working|||
+  ||Semi automatic|-8|It is not that much semiautomatic as that of datum.|
+  ||User friendly|+9|As it is a master & slave robot, so it becomes easy for the user to handle it.|
+  ||Cost|+5|It has not more components as compare to datum.|
+  ||Portable|-7|It is very heavy machine due to presence of each of two motor and voltmeter.|
+  ||Continuity maintained in working|-6|It requires charger or battery for continuous working.|
   |Design 4|Objective|Score given|Justification|
   ||Semi automatic|||
   ||User friendly|||

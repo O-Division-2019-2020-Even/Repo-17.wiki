@@ -39,9 +39,9 @@ The best concept selected is  DESIGN 2
   ||Portable|-7|It is very heavy machine due to presence of each of two motor and voltmeter.|
   ||Continuity maintained in working|-6|It requires charger or battery for continuous working.|
   |Design 4|Objective|Score given|Justification|
-  ||Semi automatic|||
-  ||User friendly|||
-  ||Cost|||
-  ||Portable|||
-  ||Continuity maintained in working|||
+  ||Semi automatic|0|Datum|
+  ||User friendly|0|Datum|
+  ||Cost|0|Datum|
+  ||Portable|0|Datum|
+  ||Continuity maintained in working|0|Datum|
   

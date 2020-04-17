@@ -1,0 +1,8 @@
+*** FUNCTION SPECIFICATION:
+
+|Sl NO|Functions|specifications|
+|1.|Should indicate the ON/OFF state of machine through LEO|This action helps us know to the state of machine whether ON/OFF|
+|2.|Receiving the input |This is done using the software through computer|
+|3.|Must repeat action of drawing process|The recorded input must be repeated using stepper motor|
+|4.|Must be able to hold the pen/pencil(means through with drawing id done)|it must hold the pen or pencil and draw whatever needed|
+|5.|Must be able to convert into a drawing signal|The machine with a servo motor does this task & single is given input|

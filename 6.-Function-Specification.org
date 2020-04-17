@@ -1,4 +1,3 @@
-*** FUNCTION SPECIFICATION:
 
 |Sl NO|Functions|specifications|
 |1.|Should indicate the ON/OFF state of machine through LEO|This action helps us to know the state of machine whether ON/OFF|

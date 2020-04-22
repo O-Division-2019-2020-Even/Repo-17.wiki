@@ -7,10 +7,7 @@
 
 * 1.Writing unit:
 | Writing unit|specifications|specifications|
-|Material interaction:|1} Material:  pen/pencil(length=12 cm,diameter=14 cm)                        
-
-                   |-----|
-                       2} the pen is placed on the holder with angular tolerance(0 to 10 degree)
+|Material interaction:|1} Material:  pen/pencil(length=12 cm,diameter=14 cm) 2} the pen is placed on the holder with angular tolerance(0 to 10 degree)|------------|
 |Data interaction:| 1 }Receive the writing single data(digital)   2}writes repeatedly using the recorded data|senses the writing signal &using pen/pencil action is performed repeatedly|
 |Spacial interaction|1.}Degree of freedom 3: where   2(for moving pen/pencil back and front) & 1(linear motion of pen)                    2.} subsystems are connected to each other with no other degree of freedom apart from the mentioned|1.Degree of freedom=0 and                                           2.}sub systems are connected with no degrees of freedom|
 * 2.Notification unit:
